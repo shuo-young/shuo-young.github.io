@@ -31,6 +31,7 @@ My research interests include:
 - **AI for Program Analysis**: Combining AI with program analysis for software understanding, testing, and security.
 
 My work includes 8 papers published at top-tier (CCF-A) venues, including **ICSE**, **ISSTA**, **USENIX Security**, **TOSEM**, **TSE**, and **TIFS**.
+My research is cited in the [U.S. NIST technical report on non-fungible token security](https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8472.pdf) (NIST IR 8472) and by research teams at Ant Group, Tencent AI Lab, Huawei Cloud, and Hon Hai Research Institute (Foxconn).
 Beyond academic research, ongoing work includes real-world vulnerability discovery, PoC development, and open-source security tooling. Selected projects include [![X Views](https://img.shields.io/badge/X%2FTwitter_Defi__Nerd__sec-300k%2B%20views-white?logo=x&style=social&logoColor=gray)](https://x.com/Defi_Nerd_sec), and [DarkNavySecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) ![GitHub stars](https://img.shields.io/github/stars/DarkNavySecurity/web3-skills).
 
 <div class="clearfix"></div>
@@ -191,15 +192,11 @@ Beyond academic research, ongoing work includes real-world vulnerability discove
 ## <a href="{{ '/cv/' | relative_url }}#academic-service" style="color: inherit">academic service</a>
 
 - **Journal Reviewer**:
-  - *IEEE Transactions on Software Engineering* (**TSE**, CCF-A, JCR Q1)
-  - *IEEE Transactions on Emerging Topics in Computational Intelligence* (**TETCI**, JCR Q1)
+  - _IEEE Transactions on Software Engineering_ (**TSE**, CCF-A, JCR Q1)
+  - _IEEE Transactions on Emerging Topics in Computational Intelligence_ (**TETCI**, JCR Q1)
 - **Program Committee Member**:
   - International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems (**BlockSys 2026**, CCF-C)
   - International Conference on Blockchain and Trustworthy Systems (**BlockSys 2023**, CCF-C)
 - **Journal & Conference Sub-reviewer**:
-  - **Journals**: *IEEE Transactions on Dependable and Secure Computing* (**TDSC**, CCF-A), *ACM Transactions on Software Engineering and Methodology* (**TOSEM**, CCF-A), *IEEE Internet of Things Journal* (**IoTJ**, CCF-C), *IEEE Transactions on Network Science and Engineering* (**TNSE**), *Blockchain: Research and Applications* (**BCRA**, CCF-B)
-  - **Conferences**: *ACL 2025* (CCF-A), *CVPR 2025* (CCF-A), *ICLR 2025* (CCF-A), *APSEC 2024* (CCF-C), *Internetware 2024* (CCF-C)
-
-<div class="visitor-map" style="max-width: 360px; margin: 2.5rem auto 1rem auto; text-align: center;">
-  <iframe src="{{ site.baseurl }}/assets/html/map.html" style="width: 100%; height: 175px; border: none; overflow: hidden; border-radius: 8px;" scrolling="no"></iframe>
-</div>
+  - **Journals**: _IEEE Transactions on Dependable and Secure Computing_ (**TDSC**, CCF-A), _ACM Transactions on Software Engineering and Methodology_ (**TOSEM**, CCF-A), _IEEE Internet of Things Journal_ (**IoTJ**, CCF-C), _IEEE Transactions on Network Science and Engineering_ (**TNSE**), _Blockchain: Research and Applications_ (**BCRA**, CCF-B)
+  - **Conferences**: _FSE 2027_ (CCF-A), _ACL 2025_ (CCF-A), _CVPR 2025_ (CCF-A), _ICLR 2025_ (CCF-A), _APSEC 2024_ (CCF-C), _Internetware 2024_ (CCF-C)

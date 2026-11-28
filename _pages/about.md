@@ -36,10 +36,6 @@ Beyond academic research, ongoing work includes real-world vulnerability discove
 
 <div class="clearfix"></div>
 
-## <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-
-{% include news.liquid limit=true %}
-
 ## security highlights
 
 <div class="security-highlights mb-4">

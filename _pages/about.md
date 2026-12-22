@@ -32,7 +32,9 @@ My research interests include:
 
 My work includes 8 papers published at top-tier (CCF-A) venues, including **ICSE**, **ISSTA**, **USENIX Security**, **TOSEM**, **TSE**, and **TIFS**.
 My research is cited in the [U.S. NIST technical report on non-fungible token security](https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8472.pdf) (NIST IR 8472) and by research teams at Ant Group, Tencent AI Lab, Huawei Cloud, and Hon Hai Research Institute (Foxconn).
+
 Beyond academic research, ongoing work includes real-world vulnerability discovery, PoC development, and open-source security tooling. Selected projects include [![X Views](https://img.shields.io/badge/X%2FTwitter_Defi__Nerd__sec-300k%2B%20views-white?logo=x&style=social&logoColor=gray)](https://x.com/Defi_Nerd_sec), and [DarkNavySecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) ![GitHub stars](https://img.shields.io/github/stars/DarkNavySecurity/web3-skills).
+I also collaborate with [Blockspace Quant Tech](https://hkquant.vercel.app/#home) on Web3 security and quantitative research in an advisory capacity.
 
 <div class="clearfix"></div>
 
